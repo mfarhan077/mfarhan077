@@ -72,6 +72,9 @@ REAL-WORLD SOLUTION
 
 My main interest is building AI-powered applications that are not only technically capable, but also **practical, accessible, and easy to use**.
 
+💼 **Open to remote opportunities** in AI/ML engineering and Flutter development.
+🌱 Currently building a **WhatsApp appointment automation system for clinics** and contributing to open source.
+
 ---
 
 <!-- ========================================================= -->
@@ -216,6 +219,34 @@ Mobile AI Applications
 
 # 🚀 Featured Projects
 
+## 🦷 Clinic WhatsApp Appointment System
+
+> **FastAPI + WhatsApp Cloud API + SQLite + Gemini**
+
+A WhatsApp appointment automation system for dental clinics. Patients book, cancel, and reschedule entirely through a natural WhatsApp conversation — no app, no dashboard. The clinic owner receives tomorrow's full schedule on WhatsApp every evening and manages availability by replying in chat.
+
+### Highlights
+
+- 💬 Natural, contextual booking conversation (English / Urdu / Roman Urdu)
+- 🚫 Double-booking prevention enforced at the database level
+- ⏰ Automatic reminder one hour before the appointment
+- 📋 9 PM owner report with the next day's schedule
+- 🧪 Tested with an automated pytest suite and CI on every push
+
+<div align="center">
+
+<a href="https://mfarhan077.github.io/dr-farhan-dental-clinic-system/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-Try%20It-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+</a>
+&nbsp;
+<a href="https://github.com/mfarhan077/dr-farhan-dental-clinic-system">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
 ## 🍅 TomatoDoc — AI Tomato Disease Detection
 
 > **Flutter + FastAPI + EfficientNetB0 + Computer Vision**
@@ -232,16 +263,6 @@ An AI-powered mobile application designed to analyze tomato leaf images and prov
 - 🌍 English / Urdu support
 - 📄 Report generation
 - 💊 Disease information and treatment guidance
-
-<div align="center">
-
-<a href="https://github.com/mfarhan077/Tomato_diseases_detection-">
-
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
-
-</a>
-
-</div>
 
 ---
 
@@ -346,6 +367,13 @@ A mobile finance application designed to track income, expenses, categories, and
 <!-- ========================================================= -->
 <!--                    GITHUB TROPHIES                        -->
 <!-- ========================================================= -->
+
+# 🌍 Open Source
+
+- 🔧 Contributing to **[ossf/cve-bin-tool](https://github.com/ossf/cve-bin-tool)** (OpenSSF) — Python CLI bug fixes with regression tests
+- 🦷 Building in public: [clinic WhatsApp appointment system](https://github.com/mfarhan077/dr-farhan-dental-clinic-system) with CI, tests, and a live demo
+
+---
 
 # 🏆 GitHub Achievements
 
