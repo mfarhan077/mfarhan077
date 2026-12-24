@@ -379,7 +379,12 @@ A mobile finance application designed to track income, expenses, categories, and
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=mfarhan077&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=6"/>
+| Achievement | Progress |
+|---|---|
+| ⚡ Quickdraw | Issue closed within minutes of opening |
+| 🦈 Pull Shark | In progress — merged pull requests |
+| 🚀 YOLO | Merged a pull request without review |
+| 🌍 Open Source | Contributing to [ossf/cve-bin-tool](https://github.com/ossf/cve-bin-tool) |
 
 </div>
 
