@@ -247,6 +247,30 @@ A WhatsApp appointment automation system for dental clinics. Patients book, canc
 
 ---
 
+## 🇵🇰 Roman Urdu Toolkit
+
+> **Python · NLP · Zero dependencies**
+
+A lightweight Python library that understands Roman Urdu messages the way people actually type them on WhatsApp — spelling variants, booking/cancellation intents, relative dates and times ("kal shaam 7 baje"), and Urdu number words. Built for WhatsApp chatbots and appointment systems in Pakistan and India.
+
+### Highlights
+
+- 🔤 Spelling normalization (chahye / chaiye → chahiye)
+- 🎯 Intent detection: booking, cancellation, reschedule, price inquiry
+- 🕐 Date/time extraction: aaj, kal, parson, subah, shaam, saade/sawa/paune
+- 🧪 25 tests, CI on Python 3.10–3.12, MIT licensed
+- 🌱 Good first issues open for contributors
+
+<div align="center">
+
+<a href="https://github.com/mfarhan077/roman-urdu-toolkit">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
 ## 🍅 TomatoDoc — AI Tomato Disease Detection
 
 > **Flutter + FastAPI + EfficientNetB0 + Computer Vision**
