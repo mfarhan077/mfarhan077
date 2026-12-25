@@ -381,9 +381,9 @@ A mobile finance application designed to track income, expenses, categories, and
 
 | Achievement | Progress |
 |---|---|
-| ⚡ Quickdraw | Issue closed within minutes of opening |
-| 🦈 Pull Shark | In progress — merged pull requests |
-| 🚀 YOLO | Merged a pull request without review |
+| ⚡ Quickdraw | ✅ Earned — issue closed within minutes of opening |
+| 🦈 Pull Shark | ✅ Earned — merged pull requests |
+| 🚀 YOLO | ✅ Earned — merged a pull request without review |
 | 🌍 Open Source | Contributing to [ossf/cve-bin-tool](https://github.com/ossf/cve-bin-tool) |
 
 </div>
