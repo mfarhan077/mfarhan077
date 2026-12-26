@@ -397,6 +397,8 @@ A mobile finance application designed to track income, expenses, categories, and
 - 🔧 Contributing to **[ossf/cve-bin-tool](https://github.com/ossf/cve-bin-tool)** (OpenSSF) — Python CLI bug fixes with regression tests
 - 🔧 Contributing to **[AOSSIE OpenVerifiableLLM](https://github.com/AOSSIE-Org/OpenVerifiableLLM)** — CLI robustness fixes with tests
 - 🔧 Contributing to **[OWASP DockSec](https://github.com/OWASP/DockSec)** — image scan completeness warnings
+- 🔧 Contributing to **[onnx/sklearn-onnx](https://github.com/onnx/sklearn-onnx)** — tree-model conversion bug fix with regression tests
+- 🔧 Contributing to **[dart-lang/http](https://github.com/dart-lang/http)** — Dart HTTP client documentation fixes
 - 🦷 Building in public: [clinic WhatsApp appointment system](https://github.com/mfarhan077/dr-farhan-dental-clinic-system) with CI, tests, and a live demo
 
 ---
