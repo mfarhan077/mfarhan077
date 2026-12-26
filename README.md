@@ -271,6 +271,30 @@ A lightweight Python library that understands Roman Urdu messages the way people
 
 ---
 
+## 🛠️ Pakistan Utils
+
+> **Python · Validation · Zero dependencies**
+
+Validators and formatters every developer building apps for Pakistan needs: CNIC validation and formatting, mobile number normalization with issuing-network detection (Jazz, Zong, Telenor, Ufone), Pakistan IBAN checks with mod-97 checksum, postal codes, vehicle plates, and lakh/crore currency formatting.
+
+### Highlights
+
+- 🪪 CNIC structural validation + canonical formatting
+- 📱 Phone normalization to E.164 with network detection
+- 🏦 PK IBAN validation (ISO 13616 mod-97)
+- 🧪 Tests + CI on Python 3.10–3.12, MIT licensed
+- 🌱 Good first issues open for contributors
+
+<div align="center">
+
+<a href="https://github.com/mfarhan077/pakistan-utils">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
 ## 🍅 TomatoDoc — AI Tomato Disease Detection
 
 > **Flutter + FastAPI + EfficientNetB0 + Computer Vision**
