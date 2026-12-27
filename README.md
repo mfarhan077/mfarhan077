@@ -423,7 +423,9 @@ A mobile finance application designed to track income, expenses, categories, and
 - 🔧 Contributing to **[OWASP DockSec](https://github.com/OWASP/DockSec)** — image scan completeness warnings
 - 🔧 Contributing to **[onnx/sklearn-onnx](https://github.com/onnx/sklearn-onnx)** — tree-model conversion bug fix with regression tests
 - 🔧 Contributing to **[dart-lang/http](https://github.com/dart-lang/http)** — Dart HTTP client documentation fixes
+- 🔧 Contributing to **[dart-lang/shelf](https://github.com/dart-lang/shelf)** — RFC 9110 If-Range handling in shelf_static with tests
 - 🦷 Building in public: [clinic WhatsApp appointment system](https://github.com/mfarhan077/dr-farhan-dental-clinic-system) with CI, tests, and a live demo
+- 🇵🇰 Building in public: [Roman Urdu Toolkit](https://github.com/mfarhan077/roman-urdu-toolkit) and [Pakistan Utils](https://github.com/mfarhan077/pakistan-utils) — open-source Python libraries with CI and good first issues
 
 ---
 
