@@ -295,6 +295,29 @@ Validators and formatters every developer building apps for Pakistan needs: CNIC
 
 ---
 
+## 🛡️ SafeFeed for Parents
+
+> **Browser Extension · On-device AI · Privacy-first**
+
+A browser extension that blurs adult content in social media feeds using on-device AI — no images ever leave the device. Protected by a parent PIN, with an activity report so parents can see what was filtered.
+
+### Highlights
+
+- 🔒 On-device AI filtering — private by design
+- 🔑 Parent PIN protection for settings
+- 📋 Activity report for parents
+- 🌱 Open source — contributions welcome
+
+<div align="center">
+
+<a href="https://github.com/mfarhan077/safe-feed-parents">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
 ## 🍅 TomatoDoc — AI Tomato Disease Detection
 
 > **Flutter + FastAPI + EfficientNetB0 + Computer Vision**
