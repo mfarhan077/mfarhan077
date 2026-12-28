@@ -313,6 +313,10 @@ A browser extension that blurs adult content in social media feeds using on-devi
 <a href="https://github.com/mfarhan077/safe-feed-parents">
 <img src="https://img.shields.io/badge/VIEW%20PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+&nbsp;
+<a href="https://safe-feed-parents.vercel.app">
+<img src="https://img.shields.io/badge/INSTALL%20PAGE-DOWNLOAD-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
 </div>
 
