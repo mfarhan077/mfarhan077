@@ -446,7 +446,7 @@ A mobile finance application designed to track income, expenses, categories, and
 # 🌍 Open Source
 
 - 🔧 Contributing to **[ossf/cve-bin-tool](https://github.com/ossf/cve-bin-tool)** (OpenSSF) — Python CLI bug fixes with regression tests
-- 🔧 Contributing to **[AOSSIE OpenVerifiableLLM](https://github.com/AOSSIE-Org/OpenVerifiableLLM)** — CLI robustness fixes with tests
+- ✅ Merged PR in **[AOSSIE OpenVerifiableLLM](https://github.com/AOSSIE-Org/OpenVerifiableLLM)** — CLI robustness fix with tests ([#501](https://github.com/AOSSIE-Org/OpenVerifiableLLM/pull/501), merged)
 - 🔧 Contributing to **[OWASP DockSec](https://github.com/OWASP/DockSec)** — image scan completeness warnings
 - 🔧 Contributing to **[onnx/sklearn-onnx](https://github.com/onnx/sklearn-onnx)** — tree-model conversion bug fix with regression tests
 - 🔧 Contributing to **[dart-lang/http](https://github.com/dart-lang/http)** — Dart HTTP client documentation fixes
