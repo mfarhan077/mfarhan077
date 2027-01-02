@@ -16,8 +16,8 @@
 <img src="https://img.shields.io/badge/GITHUB-mfarhan077-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 &nbsp;
-<a href="https://www.linkedin.com/in/farhan-zafar-121b05382/">
-<img src="https://img.shields.io/badge/LINKEDIN-Farhan%20Zafar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://x.com/Farhanzafa0r">
+<img src="https://img.shields.io/badge/X-Farhanzafa0r-000000?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
 &nbsp;
 <a href="https://farhanzafar-portfolio.vercel.app/">
@@ -451,6 +451,7 @@ A mobile finance application designed to track income, expenses, categories, and
 - 🔧 Contributing to **[onnx/sklearn-onnx](https://github.com/onnx/sklearn-onnx)** — tree-model conversion bug fix with regression tests
 - 🔧 Contributing to **[dart-lang/http](https://github.com/dart-lang/http)** — Dart HTTP client documentation fixes
 - 🔧 Contributing to **[dart-lang/shelf](https://github.com/dart-lang/shelf)** — RFC 9110 If-Range handling in shelf_static with tests
+- 🔧 Contributing to **[Stoobly/stoobly-agent](https://github.com/Stoobly/stoobly-agent)** — JMESPath rewrite fix so secret masking covers values selected through `[]`, with regression tests ([#1178](https://github.com/Stoobly/stoobly-agent/pull/1178), in review)
 - 🦷 Building in public: [clinic WhatsApp appointment system](https://github.com/mfarhan077/dr-farhan-dental-clinic-system) with CI, tests, and a live demo
 - 🇵🇰 Building in public: [Roman Urdu Toolkit](https://github.com/mfarhan077/roman-urdu-toolkit) and [Pakistan Utils](https://github.com/mfarhan077/pakistan-utils) — open-source Python libraries with CI and good first issues
 
@@ -547,8 +548,8 @@ I believe good technology should combine **intelligence, usability, and real-wor
 <img src="https://img.shields.io/badge/GitHub-mfarhan077-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/farhan-zafar-121b05382/">
-<img src="https://img.shields.io/badge/LinkedIn-Farhan%20Zafar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://x.com/Farhanzafa0r">
+<img src="https://img.shields.io/badge/X-Farhanzafa0r-000000?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
 
 <a href="https://farhanzafar-portfolio.vercel.app/">
